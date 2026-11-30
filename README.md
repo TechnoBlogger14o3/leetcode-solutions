@@ -653,3 +653,4 @@ Through completing the Blind 75 and NeetCode 150, you will have mastered:
 - 2026-11-27 — [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) (Medium) → `Medium/2026-11-27-3946-Maximum-Number-of-Items-From-Sale-I`
 - 2026-11-28 — [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) (Medium) → `Medium/2026-11-28-3947-Maximum-Number-of-Items-From-Sale-II`
 - 2026-11-29 — [Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/) (Hard) → `Hard/2026-11-29-2076-Process-Restricted-Friend-Requests`
+- 2026-11-30 — [Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders/) (Medium) → `Medium/2026-11-30-1357-Apply-Discount-Every-n-Orders`
