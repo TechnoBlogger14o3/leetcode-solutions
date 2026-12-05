@@ -656,3 +656,4 @@ Through completing the Blind 75 and NeetCode 150, you will have mastered:
 - 2026-11-30 — [Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders/) (Medium) → `Medium/2026-11-30-1357-Apply-Discount-Every-n-Orders`
 - 2026-12-03 — [Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps/) (Medium) → `Medium/2026-12-03-1202-Smallest-String-With-Swaps`
 - 2026-12-04 — [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) (Easy) → `Easy/2026-12-04-3884-First-Matching-Character-From-Both-Ends`
+- 2026-12-05 — [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) (Medium) → `Medium/2026-12-05-3561-Resulting-String-After-Adjacent-Removals`
