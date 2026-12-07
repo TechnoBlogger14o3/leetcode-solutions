@@ -658,3 +658,4 @@ Through completing the Blind 75 and NeetCode 150, you will have mastered:
 - 2026-12-04 — [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) (Easy) → `Easy/2026-12-04-3884-First-Matching-Character-From-Both-Ends`
 - 2026-12-05 — [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) (Medium) → `Medium/2026-12-05-3561-Resulting-String-After-Adjacent-Removals`
 - 2026-12-06 — [Valid Arrangement of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/) (Hard) → `Hard/2026-12-06-2097-Valid-Arrangement-of-Pairs`
+- 2026-12-07 — [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) (Medium) → `Medium/2026-12-07-2086-Minimum-Number-of-Food-Buckets-to-Feed-the-Hamsters`
