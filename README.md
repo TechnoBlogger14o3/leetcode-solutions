@@ -661,3 +661,4 @@ Through completing the Blind 75 and NeetCode 150, you will have mastered:
 - 2026-12-07 — [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) (Medium) → `Medium/2026-12-07-2086-Minimum-Number-of-Food-Buckets-to-Feed-the-Hamsters`
 - 2026-12-08 — [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) (Medium) → `Medium/2026-12-08-2256-Minimum-Average-Difference`
 - 2026-12-09 — [Match Substring After Replacement](https://leetcode.com/problems/match-substring-after-replacement/) (Hard) → `Hard/2026-12-09-2301-Match-Substring-After-Replacement`
+- 2026-12-10 — [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) (Medium) → `Medium/2026-12-10-2295-Replace-Elements-in-an-Array`
