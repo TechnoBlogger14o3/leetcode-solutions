@@ -664,3 +664,4 @@ Through completing the Blind 75 and NeetCode 150, you will have mastered:
 - 2026-12-10 — [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) (Medium) → `Medium/2026-12-10-2295-Replace-Elements-in-an-Array`
 - 2026-12-11 — [Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement/) (Medium) → `Medium/2026-12-11-3983-Subsequence-After-One-Replacement`
 - 2026-12-12 — [Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) (Medium) → `Medium/2026-12-12-3732-Maximum-Product-of-Three-Elements-After-One-Replacement`
+- 2026-12-13 — [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) (Easy) → `Easy/2026-12-13-1844-Replace-All-Digits-with-Characters`
