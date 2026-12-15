@@ -666,3 +666,4 @@ Through completing the Blind 75 and NeetCode 150, you will have mastered:
 - 2026-12-12 — [Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) (Medium) → `Medium/2026-12-12-3732-Maximum-Product-of-Three-Elements-After-One-Replacement`
 - 2026-12-13 — [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) (Easy) → `Easy/2026-12-13-1844-Replace-All-Digits-with-Characters`
 - 2026-12-14 — [Count Fertile Pyramids in a Land](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/) (Hard) → `Hard/2026-12-14-2088-Count-Fertile-Pyramids-in-a-Land`
+- 2026-12-16 — [Find All Groups of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland/) (Medium) → `Medium/2026-12-16-1992-Find-All-Groups-of-Farmland`
