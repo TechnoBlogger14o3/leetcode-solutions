@@ -674,3 +674,4 @@ Through completing the Blind 75 and NeetCode 150, you will have mastered:
 - 2026-12-20 — [Sum of Subarray Ranges](https://leetcode.com/problems/sum-of-subarray-ranges/) (Medium) → `Medium/2026-12-20-2104-Sum-of-Subarray-Ranges`
 - 2026-12-21 — [Check if an Original String Exists Given Two Encoded Strings](https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/) (Hard) → `Hard/2026-12-21-2060-Check-if-an-Original-String-Exists-Given-Two-Encoded-Strings`
 - 2026-12-22 — [Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) (Easy) → `Easy/2026-12-22-3545-Minimum-Deletions-for-At-Most-K-Distinct-Characters`
+- 2026-12-23 — [Total Appeal of A String](https://leetcode.com/problems/total-appeal-of-a-string/) (Hard) → `Hard/2026-12-23-2262-Total-Appeal-of-A-String`
