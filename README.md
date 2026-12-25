@@ -676,3 +676,4 @@ Through completing the Blind 75 and NeetCode 150, you will have mastered:
 - 2026-12-22 — [Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) (Easy) → `Easy/2026-12-22-3545-Minimum-Deletions-for-At-Most-K-Distinct-Characters`
 - 2026-12-23 — [Total Appeal of A String](https://leetcode.com/problems/total-appeal-of-a-string/) (Hard) → `Hard/2026-12-23-2262-Total-Appeal-of-A-String`
 - 2026-12-24 — [Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) (Medium) → `Medium/2026-12-24-319-Bulb-Switcher`
+- 2026-12-25 — [Bulb Switcher II](https://leetcode.com/problems/bulb-switcher-ii/) (Medium) → `Medium/2026-12-25-672-Bulb-Switcher-II`
