@@ -679,3 +679,4 @@ Through completing the Blind 75 and NeetCode 150, you will have mastered:
 - 2026-12-25 — [Bulb Switcher II](https://leetcode.com/problems/bulb-switcher-ii/) (Medium) → `Medium/2026-12-25-672-Bulb-Switcher-II`
 - 2026-12-26 — [Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) (Easy) → `Easy/2026-12-26-3842-Toggle-Light-Bulbs`
 - 2026-12-27 — [Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/) (Easy) → `Easy/2026-12-27-3894-Traffic-Signal-Color`
+- 2026-12-28 — [Minimum Lights to Illuminate a Road](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) (Medium) → `Medium/2026-12-28-3964-Minimum-Lights-to-Illuminate-a-Road`
