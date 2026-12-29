@@ -680,3 +680,4 @@ Through completing the Blind 75 and NeetCode 150, you will have mastered:
 - 2026-12-26 — [Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) (Easy) → `Easy/2026-12-26-3842-Toggle-Light-Bulbs`
 - 2026-12-27 — [Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/) (Easy) → `Easy/2026-12-27-3894-Traffic-Signal-Color`
 - 2026-12-28 — [Minimum Lights to Illuminate a Road](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) (Medium) → `Medium/2026-12-28-3964-Minimum-Lights-to-Illuminate-a-Road`
+- 2026-12-29 — [Maximum Profit from Valid Topological Order in DAG](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/) (Hard) → `Hard/2026-12-29-3530-Maximum-Profit-from-Valid-Topological-Order-in-DAG`
