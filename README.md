@@ -682,3 +682,4 @@ Through completing the Blind 75 and NeetCode 150, you will have mastered:
 - 2026-12-28 — [Minimum Lights to Illuminate a Road](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) (Medium) → `Medium/2026-12-28-3964-Minimum-Lights-to-Illuminate-a-Road`
 - 2026-12-29 — [Maximum Profit from Valid Topological Order in DAG](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/) (Hard) → `Hard/2026-12-29-3530-Maximum-Profit-from-Valid-Topological-Order-in-DAG`
 - 2026-12-30 — [Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/) (Easy) → `Easy/2026-12-30-2053-Kth-Distinct-String-in-an-Array`
+- 2026-12-31 — [Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph/) (Easy) → `Easy/2026-12-31-1791-Find-Center-of-Star-Graph`
