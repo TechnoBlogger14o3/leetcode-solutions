@@ -684,3 +684,4 @@ Through completing the Blind 75 and NeetCode 150, you will have mastered:
 - 2026-12-30 — [Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/) (Easy) → `Easy/2026-12-30-2053-Kth-Distinct-String-in-an-Array`
 - 2026-12-31 — [Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph/) (Easy) → `Easy/2026-12-31-1791-Find-Center-of-Star-Graph`
 - 2027-01-01 — [First Bad Version](https://leetcode.com/problems/first-bad-version/) (Easy) → `Easy/2027-01-01-278-First-Bad-Version`
+- 2027-01-02 — [Second Largest Digit in a String](https://leetcode.com/problems/second-largest-digit-in-a-string/) (Easy) → `Easy/2027-01-02-1796-Second-Largest-Digit-in-a-String`
